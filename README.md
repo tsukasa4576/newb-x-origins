@@ -1,6 +1,6 @@
 # Newb X Origins
 
-**Newb X Origins** is a RenderDragon Shader based on [Newb X Legacy](https://github.com/devendrn/newb-x-mcbe-shader-mcbe). It is an enhanced vanilla shader that focuses on being lightweight and having soft aesthetics. It supports Minecraft Bedrock 1.26+ (Windows/Android/iOS).
+**Newb X Origins** is a newb shader based on [Newb X Legacy](https://github.com/devendrn/newb-x-mcbe-shader-mcbe). It is an enhanced vanilla shader that focuses on being lightweight and having soft aesthetics. It supports Minecraft Bedrock 1.26+ (Windows/Android/iOS).
 
 <br>
 
